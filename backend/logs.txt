@@ -1,0 +1,50 @@
+Query: kamwali | Tool selected: housekeeping
+Query: i have ended my recharge | Tool selected: recharge
+Query: kamwali Nahin I | Tool selected: housekeeping
+Query: ok thank | Tool selected: housekeeping
+Query: kamwali bai Nahin I | Tool selected: housekeeping
+Query: ok thank you | Tool selected: small_talk
+Query: lost my sim | Tool selected: lost_sim
+Query: lost my sim | Tool selected: lost_sim
+Query: lost my sim | Tool selected: lost_sim
+Query: water issue | Tool selected: plumber
+Query: ok thanks | Tool selected: small_talk
+Query: kam wali bai nahi aayi | Tool selected: housekeeping
+Query: kam wali bai nahi aayi | Tool selected: housekeeping
+Query: kam wali bai nahi aayi | Tool selected: housekeeping
+Query: thank | Tool selected: small_talk
+Query: wali bai Nahin I | Tool selected: unknown
+Query: house help Nahin I | Tool selected: housekeeping
+Query: thank | Tool selected: small_talk
+Query: thank | Tool selected: small_talk
+Query: thank | Tool selected: small_talk
+Query: bye-bye | Tool selected: small_talk
+Query: light nahi hai | Tool selected: electrician
+Query: light nahi hai | Tool selected: electrician
+Query: thank | Tool selected: small_talk
+Query: plumber kab aaega | Tool selected: plumber
+Query: thank you bye | Tool selected: small_talk
+Query: bye-bye | Tool selected: small_talk
+Query: light nahi hai | Tool selected: electrician
+Query: ok thank you | Tool selected: small_talk
+Query: kamwali bai Nahin I | Tool selected: housekeeping
+Query: ok bye | Tool selected: small_talk
+Query: ok bye | Tool selected: small_talk
+Query: ok bye | Tool selected: small_talk
+Query: thank | Tool selected: small_talk
+Query: kamawali nahi aaye | Tool selected: housekeeping
+Query: kamawali nahi aaye | Tool selected: housekeeping
+Query: thank | Tool selected: small_talk
+Query: thank | Tool selected: small_talk
+Query: thank | Tool selected: small_talk
+Query: meri kamwali nahi aaye | Tool selected: housekeeping
+Query: ok bye | Tool selected: small_talk
+Query: ok bye | Tool selected: small_talk
+Query: kamwali Nahin I | Tool selected: housekeeping
+Query: kamwali Nahin I | Tool selected: housekeeping
+Query: plumber nahi aaye | Tool selected: plumber
+Query: Nal Mein Pani Nahin a raha hai | Tool selected: plumber
+Query: Nal Mein Pani Nahin a raha hai | Tool selected: plumber
+Query: ok thank you | Tool selected: small_talk
+Query: bye-bye | Tool selected: small_talk
+Query: bye-bye | Tool selected: small_talk
